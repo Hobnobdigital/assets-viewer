@@ -1,0 +1,16 @@
+{
+  "assets": [
+    {
+      "id": 1,
+      "title": "Elon Musk AI Prediction - Davos 2026",
+      "type": "video",
+      "src": "assets/videos/elon_musk_controversial_ai.mp4",
+      "thumbnail": "assets/thumbnails/elon_musk_thumbnail.png",
+      "size": "47 KB",
+      "duration": "15s",
+      "date": "2026-02-07",
+      "category": "interviews",
+      "description": "Elon Musk's controversial AI statement from Davos 2026 - AI will be smarter than humans by 2026"
+    }
+  ]
+}
